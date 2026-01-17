@@ -1,0 +1,17 @@
+#ifndef SEETODOS_H
+#define SEETODOS_H
+
+#include <iostream>
+#include "ToDos.h"
+
+using namespace std;
+void SeeToDos()
+{
+    for (string AllToDos : ToDos){
+        cout << AllToDos << "\n";
+    }
+    
+    
+}
+
+#endif

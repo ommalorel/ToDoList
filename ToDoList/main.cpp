@@ -1,14 +1,49 @@
-//
-//  main.cpp
-//  ToDoList
-//
-//  Created by Feyza Çakmaklı on 17.01.2026.
-//
-
 #include <iostream>
+#include "InputToDos.h"
+#include "SeeToDos.h"
+#include "ToDos.h"
+#include <vector>
+#include <cstdlib>
 
-int main(int argc, const char * argv[]) {
-    // insert code here...
-    std::cout << "Hello, World!\n";
-    return EXIT_SUCCESS;
+vector<string> ToDos = {};
+
+using namespace std;
+int main() {
+   
+    while(true){
+        
+        cout << "Welcome to your ToDo List App! Write down any of your to-dos here!" << endl;
+        string Done =  "[x]";
+        string unDone = "[]";
+        
+        cout << "Press Y to input new to-dos" << endl;
+        cout << "Press X to see todos" << endl;
+        cout << "Press Q to quit" << endl;
+        
+        char Choice;
+        
+        cin >> Choice;
+        
+        switch (Choice) {
+            case 'x':
+                SeeToDos();
+                break;
+            case 'y':
+                InputToDos();
+                break;
+            case 'q':
+                exit(0);
+                break;
+                
+            default:
+                cout << "Invalid option" << endl;
+                break;
+        }
+        
+        
+        
+    }
+    return 0;
 }
+
+
