@@ -7,6 +7,9 @@
 
 using namespace std;
 
+string Done =  "[x]";
+string unDone = "[]";
+
 void SeeToDos();
 void InputToDos()
 {
@@ -16,7 +19,7 @@ void InputToDos()
         
     cout << "Write any ToDo You want to do!" << endl;
     cin >> ToDoInput;
-    ToDos.push_back(ToDoInput);
+    ToDos.push_back(unDone + ToDoInput);
     
     
 }

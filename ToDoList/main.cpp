@@ -13,8 +13,6 @@ int main() {
     while(true){
         
         cout << "Welcome to your ToDo List App! Write down any of your to-dos here!" << endl;
-        string Done =  "[x]";
-        string unDone = "[]";
         
         cout << "Press Y to input new to-dos" << endl;
         cout << "Press X to see todos" << endl;
